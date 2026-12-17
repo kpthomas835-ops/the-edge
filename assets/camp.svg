@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#8fd1d0"/><stop offset=".72" stop-color="#ffdf9c"/></linearGradient>
+ <g id="fir" stroke="#153e37" stroke-width="4" stroke-linejoin="round"><path fill="#795037" d="M-6 0v-65H6V0Z"/><path fill="#286554" d="M0-208  -36-132 -20-138 -52-80 -29-89 -66-20 0-36 66-20 31-86 52-78 21-139 38-130Z"/><path fill="#194c42" stroke="none" d="M0-200 0-39 60-24 26-90 47-82 16-143 32-137Z"/></g>
+ <g id="cloud" fill="#fff6d8"><path d="M0 0Q5-24 43-21C47-61 108-63 116-26Q153-32 159-9Q191-9 196 0Z"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0H1100V560H0Z"/>
+<circle cx="835" cy="147" r="101" fill="#ffae4a"/><circle cx="835" cy="147" r="86" fill="#ffcd61"/>
+<use href="#cloud" transform="translate(925 99) scale(.74)"/><use href="#cloud" transform="translate(478 91) scale(.61)"/>
+<path fill="#739598" d="M0 352 175 239 300 350 520 186 565 208 680 97 780 205 830 171 930 259 1100 122V500H0Z"/>
+<path fill="#fff5d4" d="M600 175 680 97 752 175 693 146 681 167 656 140Z"/>
+<path fill="#527978" d="M680 97 668 229 605 315 870 316Z"/>
+<path fill="#d9774e" d="M0 332 110 274 213 314 374 280 458 305 550 260 643 274 748 208 808 207 840 174 947 175 990 235 1100 221V460H0Z"/>
+<path fill="#a55034" d="M750 208 808 207 840 174 833 259 858 232 872 290 911 260 942 304 957 198 990 235 1100 221V470H474Z"/>
+<path fill="#366258" d="M0 307Q135 288 311 352T660 354L1100 266V560H0Z"/>
+<use href="#fir" transform="translate(34 402) scale(.83)"/><use href="#fir" transform="translate(115 394) scale(.54)"/><use href="#fir" transform="translate(505 402) scale(.68)"/><use href="#fir" transform="translate(569 400) scale(.5)"/><use href="#fir" transform="translate(1058 380) scale(1.26)"/><use href="#fir" transform="translate(982 360) scale(.7)"/>
+<path fill="#96ac63" d="M0 389Q198 323 460 395T1100 348V560H0Z"/>
+<path fill="#558150" d="M0 425Q224 363 431 449T1100 405V560H0Z"/>
+<g stroke="#233b30" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#e96d35" d="M105 451 228 304 383 340 460 459Z"/>
+<path fill="#ffba50" d="M105 451 228 304 336 457Z"/>
+<path fill="#253e37" d="M164 452 226 339 275 453Z"/>
+<path fill="none" d="M219 293 237 316M236 293 218 317M228 304 58 462M383 340 505 449"/>
+<path fill="#8a452b" d="m470 480 109 23 4-16-108-22Zm2 8 105-22 3 16-104 23Z"/>
+<path fill="#ff7334" d="M529 478Q477 474 496 415L512 435Q531 414 521 382Q559 405 549 438L565 419Q587 475 529 478Z"/>
+<path fill="#ffde67" stroke="none" d="M529 475Q505 462 533 432Q558 465 529 475Z"/>
+<path stroke="#ffce63" d="m489 395-6-8m69 6 7-11m-47-13-3-9"/>
+<path fill="#b86242" d="M612 560 679 456 776 433 792 405 1025 398 1100 426V560Z"/>
+<path fill="#e79457" d="M679 456 776 433 792 405 1025 398 1100 426 925 435 891 451Z"/>
+<path fill="none" stroke="#853f32" d="m771 495 66-10m126 23 116-30m-312 63 48-9"/>
+</g>
+<!-- Mountain goat -->
+<g transform="translate(886 400)" stroke="#263b32" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#fff5d9" d="M-50-55-48 5H-25L-12-47M19-47 28 5H52L58-55"/>
+<path fill="#263b32" d="M-48-5H-25V5H-48ZM28-5H52V5H28Z"/>
+<path fill="#fff6df" d="M43-89Q78-121 81-101Q87-81 62-76C94-41 51-10 12-22Q-39-11-57-43Q-78-81-52-107Z"/>
+<path fill="#643f32" d="M-73-144Q-72-188-35-198Q-58-171-49-145ZM-38-144Q-25-187 5-182Q-15-170-13-130Z"/>
+<path fill="#f36436" d="M-71-82Q-49-51-6-79L36-66 19-61 34-46-10-59Q-47-31-71-63Z"/>
+<path fill="#fff6df" d="M-87-135Q-127-158-129-141Q-124-117-95-114C-118-72-74-61-62-62L-55-44-42-63Q-3-63-3-118Q26-115 33-141Q29-153-8-137Q-10-157-36-154L-30-166Q-59-169-68-152Q-84-156-87-135Z"/>
+<ellipse cx="-66" cy="-90" rx="32" ry="23" fill="#efce9d" stroke="none"/>
+<path fill="#263b32" d="M-79-98Q-66-104-57-98L-67-91Z"/>
+<path fill="none" stroke-width="4" d="M-67-91Q-63-78-51-86"/>
+<g fill="#263b32" stroke="none"><ellipse cx="-85" cy="-118" rx="6" ry="9"/><ellipse cx="-39" cy="-117" rx="6" ry="9"/></g>
+<path stroke="#ef9b70" stroke-width="5" d="M-98-104h8m57 1h10"/>
+</g>
+</svg>
